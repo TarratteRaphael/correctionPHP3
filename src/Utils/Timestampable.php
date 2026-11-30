@@ -1,6 +1,6 @@
 <?php
 
-namespace LaManu;
+namespace LaManu\Utils;
 trait Timestampable 
 {
     private ?\DateTimeImmutable $createdAt = null;

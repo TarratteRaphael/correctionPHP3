@@ -1,6 +1,6 @@
 <?php declare(strict_types=1);
 
-namespace LaManu;
+namespace LaManu\Utils;
 
 use DateTimeImmutable;
 class DateTime 

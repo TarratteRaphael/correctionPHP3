@@ -2,7 +2,7 @@
     "name": "jaray/correction-php3",
     "autoload": {
         "psr-4": {
-            "Jaray\\CorrectionPhp3\\": "src/"
+            "LaManu\\": "src/"
         }
     },
     "authors": [

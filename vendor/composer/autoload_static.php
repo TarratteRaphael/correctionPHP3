@@ -7,14 +7,14 @@ namespace Composer\Autoload;
 class ComposerStaticInitf6fdb5b92197e4df2bc5bb1f5cd2bb23
 {
     public static $prefixLengthsPsr4 = array (
-        'J' =>
+        'L' =>
         array (
-            'Jaray\\CorrectionPhp3\\' => 21,
+            'LaManu\\' => 7,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Jaray\\CorrectionPhp3\\' =>
+        'LaManu\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),

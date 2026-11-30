@@ -1,6 +1,8 @@
 <?php
 
-namespace LaManu; 
+namespace LaManu\Models;
+
+use LaManu\Utils\Timestampable; 
 class Order 
 {
     use Timestampable;

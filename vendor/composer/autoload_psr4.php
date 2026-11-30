@@ -6,5 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Jaray\\CorrectionPhp3\\' => array($baseDir . '/src'),
+    'LaManu\\' => array($baseDir . '/src'),
 );

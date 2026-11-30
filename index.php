@@ -1,7 +1,13 @@
 <?php
+
+use LaManu\Models\Order;
+use LaManu\Models\User;
+use LaManu\Utils\DateTime as DT;
+
 define('DOCUMENT_ROOT', $_SERVER['DOCUMENT_ROOT']);
 
-require_once('./helper/autoload.php');
-$dateTime = new LaManu\DateTime();
-$user = new LaManu\User;
-$order = new LaManu\Order;
+require 'vendor/autoload.php';
+
+$dateTime = new DT();
+$user = new User();
+$order = new Order();
