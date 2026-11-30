@@ -1,21 +1,22 @@
 <?php
 
+namespace LaManu;
 trait Timestampable 
 {
-    private ?DateTimeImmutable $createdAt = null;
-    private ?DateTimeImmutable $updateAt = null;
+    private ?\DateTimeImmutable $createdAt = null;
+    private ?\DateTimeImmutable $updateAt = null;
 
     public function setCreatedAt(): self 
     {
         if($this->createdAt === null) {
-            $this->createdAt = new DateTimeImmutable();
+            $this->createdAt = new \DateTimeImmutable();
         }
         return $this;
     }
 
     public function setUpdatedAt(): self 
     {
-        $this->updateAt = new DateTimeImmutable();
+        $this->updateAt = new \DateTimeImmutable();
         return $this;
     }
 }

@@ -1,6 +1,7 @@
 <?php
 
-class Order 
+namespace LaManu;
+class User 
 {
     use Timestampable;
 
@@ -10,4 +11,5 @@ class Order
 
 
     }
+
 }
