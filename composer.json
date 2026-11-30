@@ -1,0 +1,15 @@
+{
+    "name": "jaray/correction-php3",
+    "autoload": {
+        "psr-4": {
+            "Jaray\\CorrectionPhp3\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "TarratteRaphael",
+            "email": "raphtrt80@gmail.com"
+        }
+    ],
+    "require": {}
+}
